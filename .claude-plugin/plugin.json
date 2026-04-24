@@ -1,0 +1,12 @@
+{
+  "name": "review-claim-classifier",
+  "version": "0.1.0",
+  "description": "리뷰 xlsx/JSON을 80건/배치로 병렬 분류해 4시트 분석 xlsx 생성. 8대분류·29소분류·4감성·14타겟. TV 거치대 카테고리 분류표 내장.",
+  "author": {
+    "name": "박찬주",
+    "email": "parkchanju1019@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": ["review", "claim-classification", "sentiment", "naver", "claude-skill"],
+  "skills": ["./skills/review-claim-classifier"]
+}
